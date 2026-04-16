@@ -1,0 +1,82 @@
+<div id="character_expression_images_container" class="character-expression-images-settings extension_container">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Character Expression Images</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <div class="character-expression-images-stack">
+                <label class="checkbox_label" for="character_expression_images_enabled">
+                    <input id="character_expression_images_enabled" type="checkbox" />
+                    <span>Enable expression image generator</span>
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Character name</span>
+                    <input id="character_expression_images_character_name" class="text_pole" type="text" placeholder="Use current character name" />
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Expression group</span>
+                    <input id="character_expression_images_expression_group" class="text_pole" type="text" placeholder="expressions" />
+                </label>
+
+                <div class="character-expression-images-inline-actions">
+                    <div id="character_expression_images_fill_current" class="menu_button">Use current character</div>
+                    <div id="character_expression_images_start" class="menu_button menu_button_primary">Generate Expression Images</div>
+                </div>
+
+                <label class="character-expression-images-field">
+                    <span>NanoGPT model</span>
+                    <select id="character_expression_images_model" class="text_pole"></select>
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Resolution</span>
+                    <input id="character_expression_images_resolution" class="text_pole" type="text" placeholder="768x1024" />
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Steps</span>
+                    <input id="character_expression_images_steps" class="text_pole" type="number" min="1" max="100" step="1" />
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Guidance scale</span>
+                    <input id="character_expression_images_guidance" class="text_pole" type="number" min="0" max="20" step="0.1" />
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Delay between requests (seconds)</span>
+                    <input id="character_expression_images_delay" class="text_pole" type="number" min="0" max="300" step="1" />
+                </label>
+
+                <label class="checkbox_label" for="character_expression_images_show_quick_button">
+                    <input id="character_expression_images_show_quick_button" type="checkbox" />
+                    <span>Show character card quick action</span>
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Prompt template</span>
+                    <textarea id="character_expression_images_prompt_template" class="text_pole" rows="4" placeholder="Use {{expression}} in the prompt."></textarea>
+                </label>
+
+                <label class="character-expression-images-field">
+                    <span>Negative prompt</span>
+                    <textarea id="character_expression_images_negative_prompt" class="text_pole" rows="2" placeholder="Optional"></textarea>
+                </label>
+
+                <div class="character-expression-images-field">
+                    <span>Select expressions</span>
+                    <div id="character_expression_images_expression_list" class="character-expression-images-expression-list"></div>
+                </div>
+
+                <div class="character-expression-images-help">
+                    Expressions are loaded from the external file [public/scripts/extensions/third-party/character-expression-images/expressions.json](public/scripts/extensions/third-party/character-expression-images/expressions.json).
+                </div>
+
+                <small id="character_expression_images_status" class="character-expression-images-status">Idle</small>
+            </div>
+        </div>
+    </div>
+</div>
